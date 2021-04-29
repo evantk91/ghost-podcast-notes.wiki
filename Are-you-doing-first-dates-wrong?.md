@@ -15,7 +15,8 @@
       * "I want to get to know someones passion"
       * "I want to meet someone new"
 * DO - text them before hand
-* no sweatpants
+* normalize communication - remove anxiety
+
 
 
    
